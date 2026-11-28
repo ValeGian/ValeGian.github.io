@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T16:42:03.877Z",
-  "days": 65,
+  "generatedAt": "2026-11-28T15:34:06.896Z",
+  "days": 66,
   "cards": 87,
   "medianRelativeError": {
     "avg7": 0.0771,
     "avg30": 0.0519
   },
   "samples": {
-    "avg7": 3447,
-    "avg30": 1697
+    "avg7": 3494,
+    "avg30": 1743
   },
   "frozenCards": [],
-  "largeWeeklyJumps": 70
+  "largeWeeklyJumps": 74
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T17:37:25.056Z",
+  "generatedAt": "2026-11-29T21:39:30.005Z",
   "cards": [
     {
       "cardId": "S10a-074"
@@ -111,6 +111,9 @@
     {
       "cardId": "SV2a-171",
       "variantId": "jr7oetx1mqug9"
+    },
+    {
+      "cardId": "SV2a-176"
     },
     {
       "cardId": "SV2a-182",

@@ -1,0 +1,132 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Study" description="Study notes." noindex>
+  <div class="page study">
+    <h1>Study</h1>
+    <div id="study-app">Loading…</div>
+  </div>
+</BaseLayout>
+
+<script>
+  import { start } from '../../study/app';
+  start();
+</script>
+
+<style is:global>
+  /* Scoped by .study: the app builds its own DOM, which Astro's component scoping does not reach. */
+  .study { padding-block: var(--space-12) var(--space-16); }
+  @media (min-width: 72rem) { .study { max-width: 80rem; } }
+  .study h1 { font-family: var(--font-prose); font-size: var(--size-2xl); margin: 0 0 var(--space-4); }
+  .study button, .study select, .study input, .study textarea { font: inherit; color: inherit; box-sizing: border-box; max-width: 100%; }
+  .study select { min-width: 0; }
+  .study-summary { color: var(--muted); font-size: var(--size-sm); margin: 0 0 var(--space-4); }
+
+  .study .follow { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-6); }
+  .study .follow a {
+    display: inline-flex; gap: var(--space-2); align-items: baseline; padding: var(--space-1) var(--space-3);
+    border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; font-size: var(--size-sm);
+  }
+  .study .follow a:hover { border-color: var(--accent); }
+  .study .follow-kind { font-size: var(--size-xs); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+
+  .study .tabs { display: flex; gap: var(--space-2); align-items: center; border-bottom: 1px solid var(--rule); margin-bottom: var(--space-6); }
+  .study .tab { background: none; border: 0; padding: var(--space-2) var(--space-3); cursor: pointer; color: var(--muted); border-bottom: 2px solid transparent; }
+  .study .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+  .study #study-export { margin-left: auto; }
+
+  .study .link-btn { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; font-size: var(--size-sm); }
+  .study .link-btn.danger { color: var(--down); }
+  .study .primary { background: var(--accent); color: var(--paper); border: 0; border-radius: 6px; padding: var(--space-2) var(--space-4); cursor: pointer; }
+
+  .study .publish-bar {
+    position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center;
+    padding: var(--space-3) var(--space-4); margin-bottom: var(--space-4); background: var(--accent-soft); border-radius: 8px; font-size: var(--size-sm);
+  }
+  .study .token-form { display: flex; gap: var(--space-2); }
+  .study .token-form input { min-width: 16rem; padding: var(--space-1) var(--space-2); border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--paper); }
+
+  .study .track { margin-bottom: var(--space-12); }
+  .study .track h2 { font-size: var(--size-lg); margin: 0 0 var(--space-1); display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: baseline; }
+  .study .track-progress { font-size: var(--size-sm); color: var(--muted); font-weight: 400; }
+  .study .track-desc { color: var(--muted); margin: 0 0 var(--space-2); max-width: var(--measure); }
+  .study progress { width: 100%; height: 6px; accent-color: var(--accent); }
+  .study .plan-list { list-style: none; padding: 0; margin: var(--space-3) 0 0; display: grid; gap: var(--space-2); }
+  .study .plan-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3); align-items: baseline; }
+  .study .plan-body { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); align-items: baseline; }
+  .study .plan-row.s-done a { color: var(--muted); text-decoration: line-through; }
+  .study .plan-meta { color: var(--muted); font-size: var(--size-xs); }
+
+  .study .verdict { font-size: var(--size-xs); padding: 1px var(--space-2); border-radius: 4px; background: var(--paper-sunk); white-space: nowrap; }
+  .study .v-core { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .study .v-drop { color: var(--down); }
+
+  /* minmax(0, 1fr): the swipeable chip rows must scroll inside the column, not widen it past the screen. */
+  .study .filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); margin-bottom: var(--space-6); }
+  .study #study-q { width: 100%; padding: var(--space-2) var(--space-3); border: 1px solid var(--rule-strong); border-radius: 6px; background: var(--paper); }
+  .study .chip-row, .study .filter-selects { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .study .chip { border: 1px solid var(--rule); background: var(--paper); border-radius: 999px; padding: 2px var(--space-3); cursor: pointer; font-size: var(--size-sm); }
+  .study .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+  .study .filter-selects select { padding: var(--space-1) var(--space-2); border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); }
+  .study .count { color: var(--muted); font-size: var(--size-sm); margin: 0; }
+
+  .study .cards { display: grid; gap: var(--space-4); }
+  .study .study-card { border: 1px solid var(--rule); border-radius: 8px; padding: var(--space-4); display: grid; gap: var(--space-2); }
+  .study .study-card.s-done { opacity: .7; }
+  .study .card-head { display: flex; gap: var(--space-3); justify-content: space-between; align-items: baseline; }
+  .study .card-title { font-weight: 600; }
+  .study .card-meta, .study .card-why { color: var(--muted); font-size: var(--size-sm); margin: 0; }
+  .study .card-summary { margin: 0; max-width: 80ch; }
+  .study .card-tags { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+  .study .tag { border: 0; background: var(--paper-sunk); border-radius: 4px; padding: 0 var(--space-2); font-size: var(--size-xs); cursor: pointer; }
+  .study .card-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; font-size: var(--size-sm); }
+  .study .card-actions select { padding: 2px var(--space-2); border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); }
+  .study .done-at { color: var(--up); }
+  .study .card-notes textarea { width: 100%; margin-top: var(--space-2); padding: var(--space-2); border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+
+  .study .add-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: var(--space-4); max-width: 48rem; }
+  .study .add-form label { display: grid; gap: var(--space-1); font-size: var(--size-sm); }
+  .study .add-form .wide { grid-column: 1 / -1; }
+  .study .add-form input, .study .add-form select, .study .add-form textarea { padding: var(--space-2); border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--paper); }
+  .study .empty { color: var(--muted); }
+
+  .study .plan-line { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); align-items: baseline; }
+  .study .plan-body { display: grid; gap: var(--space-1); }
+  .study .plan-desc { margin: 0; font-size: var(--size-sm); max-width: 80ch; }
+  .study .plan-row .card-tags { margin-top: 2px; }
+  .study .filter-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+  .study .filter-toggle { display: none; }
+  .study .card-tags .tag { padding: 2px var(--space-2); }
+
+  /* Phones (e.g. a Galaxy S10 at 360 CSS px): one column, swipeable chip rows, filters behind a toggle,
+     bigger tap targets, sticky tabs. */
+  @media (max-width: 40rem) {
+    .study { padding-block: var(--space-6) var(--space-12); }
+    .study h1 { font-size: var(--size-xl); margin-bottom: var(--space-2); }
+    .study .follow, .study .chip-row.scroll {
+      flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+      margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); padding-bottom: 2px;
+    }
+    .study .follow::-webkit-scrollbar, .study .chip-row.scroll::-webkit-scrollbar { display: none; }
+    .study .follow a, .study .chip { white-space: nowrap; flex: none; min-height: 2.25rem; display: inline-flex; align-items: center; }
+    .study .tabs { position: sticky; top: 0; z-index: 3; background: var(--paper); }
+    .study .tab { padding: var(--space-3) var(--space-3); }
+    .study #study-export { font-size: var(--size-xs); }
+    .study .filter-toggle {
+      display: inline-flex; justify-self: start; min-height: 2.25rem; align-items: center; padding: 0 var(--space-3);
+      border: 1px solid var(--rule-strong); border-radius: 6px; background: var(--paper); cursor: pointer;
+    }
+    .study .filter-panel { display: none; }
+    .study .filter-panel.open { display: grid; }
+    .study .filter-selects select { flex: 1 1 45%; min-height: 2.5rem; }
+    .study .study-card { padding: var(--space-3); }
+    .study .card-head { flex-wrap: wrap; }
+    .study .card-actions select { min-height: 2.5rem; }
+    .study .plan-row input[type="checkbox"] { width: 1.25rem; height: 1.25rem; }
+    .study .tag { min-height: 1.75rem; display: inline-flex; align-items: center; }
+    .study .publish-bar { top: 3rem; }
+    .study .token-form { flex-wrap: wrap; width: 100%; }
+    .study .token-form input { min-width: 0; flex: 1; }
+  }
+</style>

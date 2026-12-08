@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /personal/
+Disallow: /study/
 
 Sitemap: https://valegian.github.io/sitemap.xml

@@ -956,6 +956,26 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-15 — rev 68 (open source: highlights, then a recap that stays current) ✅
+
+- **The Open source section is now a few hand-picked highlights and one recap row.** The
+  highlights stay in `profile.json`. The recap ("3 merged pull requests in …", linking to
+  the full list on GitHub) is `src/data/open-source.json`, which
+  `npm run data:open-source` writes from GitHub's search API.
+- **Only merged pull requests count**, in public projects that are neither mine nor
+  Translated's. One merged into someone's fork does not count: it has not reached the
+  project. Among the highlights, Lara Mini is the exception: its ports are listed while in
+  review.
+- **The Open source workflow refreshes the recap weekly** (Mondays 05:47 UTC) and commits
+  only when it changes; Deploy follows it as it follows Prices. The profile README
+  (ValeGian/ValeGian) copies the same `summary` an hour later, so the wording lives here
+  only.
+- Highlights now: Lara Mini model support (Transformers merged; vLLM, SGLang and
+  TensorRT-LLM in review) and whole-matrix Muon in vLLM Speculators (#1556, merged).
+  Dropped: the TensorRT-LLM and SGLang bug-report row and the vLLM EPLB issue, which are
+  not merged pull requests.
+- 2 tests, 149 passing.
+
 ### 2026-11-12 — rev 67 (a bought tile shows its target, not the market) ✅
 
 - **A bought tile in grid view now shows the bought price, then `target €…` where

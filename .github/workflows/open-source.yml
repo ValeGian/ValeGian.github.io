@@ -1,0 +1,46 @@
+name: Open source
+
+on:
+  schedule:
+    # Mondays 05:47 UTC, off the top of the hour, when GitHub's scheduler is busiest.
+    # The profile README (ValeGian/ValeGian) reads the result an hour later.
+    - cron: '47 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: open-source
+  cancel-in-progress: false
+
+jobs:
+  recap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Count merged pull requests
+        run: npm run data:open-source
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate what was written
+        run: npm run validate
+
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add src/data/open-source.json
+          if git diff --cached --quiet; then
+            echo 'nothing changed'
+            exit 0
+          fi
+          git commit -m "chore(open-source): recap $(date -u +%F)"
+          git push

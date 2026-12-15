@@ -88,21 +88,16 @@
       "heading": "Open source",
       "items": [
         {
-          "title": "Hugging Face Transformers",
+          "title": "Lara Mini model support",
           "href": "https://github.com/huggingface/transformers/pull/50819",
-          "description": "Added Lara Mini, a hybrid Gated DeltaNet and MoE model; merged and featured in the v5.24.0 release notes.",
+          "description": "Added Lara Mini, a hybrid Gated DeltaNet and MoE model, to Hugging Face Transformers: merged and featured in the v5.24.0 release notes. Support for <a href=\"https://github.com/vllm-project/vllm/pull/67978\">vLLM</a>, <a href=\"https://github.com/sgl-project/sglang/pull/57027\">SGLang</a> and <a href=\"https://github.com/NVIDIA/TensorRT-LLM/pull/23740\">TensorRT-LLM</a> is in review.",
           "aside": "2026"
         },
         {
-          "title": "vLLM",
-          "href": "https://github.com/vllm-project/vllm/pull/67978",
-          "description": "Lara Mini support with tensor, pipeline and expert parallelism (in review), and the root cause of a <a href=\"https://github.com/vllm-project/vllm/issues/67054\">silent bug in expert-parallel load balancing</a> that dropped GSM8K accuracy from 86% to 56%.",
+          "title": "vLLM Speculators",
+          "href": "https://github.com/vllm-project/speculators/pull/1556",
+          "description": "Muon under FSDP2 runs Newton-Schulz on whole weight matrices instead of their shards: up to 1.9× faster training steps, with the update torch computes on unsharded matrices. Merged.",
           "aside": "2026"
-        },
-        {
-          "title": "TensorRT-LLM and SGLang",
-          "description": "Bug reports and root-cause analyses for TensorRT-LLM from production use, and fixes in SGLang's SpecForge.",
-          "aside": "2024–2025"
         }
       ]
     },

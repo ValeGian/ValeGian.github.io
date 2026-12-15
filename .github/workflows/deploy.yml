@@ -4,9 +4,9 @@ on:
   push:
     branches: [master]
   # A push made with GITHUB_TOKEN does not trigger other workflows, so the nightly price
-  # and weekly open-source commits would never reach the site. Deploy when they finish instead.
+  # commit would never reach the site. Deploy when that workflow finishes instead.
   workflow_run:
-    workflows: [Prices, Open source]
+    workflows: [Prices]
     types: [completed]
   workflow_dispatch:
 

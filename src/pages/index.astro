@@ -4,7 +4,6 @@ import RuledIndex from '@components/RuledIndex.astro';
 import IndexRow from '@components/IndexRow.astro';
 import Particulars from '@components/Particulars.astro';
 import profile from '@data/profile.json';
-import openSource from '@data/open-source.json';
 
 const { identity, links, education, sections } = profile;
 const paragraphs = identity.bio.split('\n\n');
@@ -47,14 +46,6 @@ const person = {
         {section.items.map((item) => (
           <IndexRow title={item.title} href={item.href} description={item.description} aside={item.aside} />
         ))}
-        {section.id === 'open-source' && (
-          <IndexRow
-            title="All merged pull requests"
-            href={openSource.list}
-            description={openSource.summary}
-            aside={`since ${openSource.since}`}
-          />
-        )}
       </RuledIndex>
     ))}
   </div>

@@ -956,6 +956,15 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-15 — rev 69 (open source: highlights only) ✅
+
+- **The recap row is gone, and so is everything that kept it current**: the stats
+  script, its schema and data file, its test, and the Open source workflow. Deploy again
+  follows Prices only. The recap counted the highlighted pull requests too, so it
+  repeated the rows above it.
+- The section is the hand-picked highlights of rev 68, under the same rule: merged pull
+  requests only, except Lara Mini, whose ports are listed while in review.
+
 ### 2026-12-15 — rev 68 (open source: highlights, then a recap that stays current) ✅
 
 - **The Open source section is now a few hand-picked highlights and one recap row.** The

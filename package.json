@@ -36,7 +36,6 @@
     "data:calibrate": "node scripts/calibrate.mjs",
     "data:decrypt": "node scripts/decrypt-personal.mjs",
     "data:history": "node scripts/build-history.mjs",
-    "data:open-source": "node scripts/open-source-stats.mjs",
     "photo": "node scripts/add-photo.mjs"
   },
   "dependencies": {

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T21:41:45.700Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T01:50:00.350Z",
   "prices": {
     "S12a-212": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 99.58,
       "avg7": 92.89,
       "avg1": 74,
@@ -17,7 +17,7 @@
     "S12a-213": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 33.6,
       "avg7": 32.81,
       "avg1": 25,
@@ -28,7 +28,7 @@
     "S12a-215": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.816Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 37.87,
       "avg7": 43.01,
       "avg1": 40.74,
@@ -39,7 +39,7 @@
     "S12a-218": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.857Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 42.04,
       "avg7": 48.5,
       "avg1": 27.39,
@@ -50,7 +50,7 @@
     "S12a-221": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 103.78,
       "avg7": 99.83,
       "avg1": 155,
@@ -61,7 +61,7 @@
     "S12a-228": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.819Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 41.26,
       "avg7": 38.82,
       "avg1": 34.05,
@@ -72,7 +72,7 @@
     "S12a-233": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 12.85,
       "avg7": 15.64,
       "avg1": 11,
@@ -83,7 +83,7 @@
     "S12a-234": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.857Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 28.93,
       "avg7": 30.43,
       "avg1": 28.95,
@@ -94,7 +94,7 @@
     "S12a-259": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.562Z",
       "avg30": 80.42,
       "avg7": 77.6,
       "avg1": 78.95,
@@ -105,7 +105,7 @@
     "S12a-260": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 83.65,
       "avg7": 76.72,
       "avg1": 78.3,
@@ -116,7 +116,7 @@
     "S12a-261": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.857Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 192.26,
       "avg7": 177.6,
       "avg1": 172.76,
@@ -127,7 +127,7 @@
     "S12a-262": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.816Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 131.33,
       "avg7": 137.03,
       "avg1": 113.6,
@@ -138,7 +138,7 @@
     "S8b-195": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.562Z",
       "avg30": 12.03,
       "avg7": 11.55,
       "avg1": 11.33,
@@ -149,7 +149,7 @@
     "SV1a-080": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 106.24,
       "avg7": 103.8,
       "avg1": 50,
@@ -160,7 +160,7 @@
     "SV1S-083": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.819Z",
+      "updated": "2026-12-14T12:23:52.554Z",
       "avg30": 10.52,
       "avg7": 10.08,
       "avg1": 9.5,
@@ -171,7 +171,7 @@
     "SV1S-084": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.819Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 10.29,
       "avg7": 10.01,
       "avg1": 9.66,
@@ -182,7 +182,7 @@
     "SV1S-101": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.828Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 158.17,
       "avg7": 147.98,
       "avg1": 125,
@@ -193,7 +193,7 @@
     "SV1V-086": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.857Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 14.25,
       "avg7": 13.62,
       "avg1": 12.22,
@@ -204,7 +204,7 @@
     "SV2a-166": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.554Z",
       "avg30": 16.77,
       "avg7": 17.62,
       "avg1": 21.08,
@@ -215,7 +215,7 @@
     "SV2a-167": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.585Z",
       "avg30": 11.56,
       "avg7": 12.42,
       "avg1": 11.48,
@@ -226,7 +226,7 @@
     "SV2a-168": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.554Z",
       "avg30": 24.08,
       "avg7": 29.09,
       "avg1": 31.57,
@@ -237,7 +237,7 @@
     "SV2a-169": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 16.32,
       "avg7": 17.4,
       "avg1": 12.39,
@@ -248,7 +248,7 @@
     "SV2a-170": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.554Z",
       "avg30": 19.68,
       "avg7": 20.52,
       "avg1": 29.12,
@@ -259,7 +259,7 @@
     "SV2a-171": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.570Z",
       "avg30": 12.24,
       "avg7": 12.55,
       "avg1": 10.1,
@@ -270,7 +270,7 @@
     "SV2a-182": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.585Z",
       "avg30": 12.94,
       "avg7": 13.93,
       "avg1": 24.49,
@@ -281,7 +281,7 @@
     "SV2a-183": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.828Z",
+      "updated": "2026-12-14T12:23:52.562Z",
       "avg30": 22.37,
       "avg7": 26.7,
       "avg1": 41.95,
@@ -292,7 +292,7 @@
     "SV2a-200": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 100.42,
       "avg7": 108.94,
       "avg1": 87.25,
@@ -303,7 +303,7 @@
     "SV2a-201": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 336.49,
       "avg7": 324.22,
       "avg1": 250,
@@ -314,7 +314,7 @@
     "SV2a-202": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 103.54,
       "avg7": 100.54,
       "avg1": 90,
@@ -325,7 +325,7 @@
     "SV2a-203": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.816Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 54.21,
       "avg7": 49.4,
       "avg1": 43.99,
@@ -336,7 +336,7 @@
     "SV2D-092": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.811Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 36.16,
       "avg7": 34.85,
       "avg1": 38.99,
@@ -347,7 +347,7 @@
     "SV2P-077": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.570Z",
       "avg30": 9.35,
       "avg7": 9.04,
       "avg1": 6.83,
@@ -358,7 +358,7 @@
     "SV3-110": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.828Z",
+      "updated": "2026-12-14T12:23:52.585Z",
       "avg30": 12.72,
       "avg7": 11.53,
       "avg1": 12.34,
@@ -369,7 +369,7 @@
     "SV3a-069": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.799Z",
+      "updated": "2026-12-14T12:23:52.570Z",
       "avg30": 20.05,
       "avg7": 22.9,
       "avg1": 18.49,
@@ -380,7 +380,7 @@
     "SV4a-339": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.828Z",
+      "updated": "2026-12-14T12:23:52.585Z",
       "avg30": 2.43,
       "avg7": 1.85,
       "avg1": 2.35,
@@ -391,7 +391,7 @@
     "SV5M-073": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.816Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 12.28,
       "avg7": 10.14,
       "avg1": 10.75,
@@ -402,7 +402,7 @@
     "SV5M-074": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.828Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 12.37,
       "avg7": 11.06,
       "avg1": 9.07,
@@ -413,7 +413,7 @@
     "SV6-104": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.824Z",
+      "updated": "2026-12-14T12:23:52.575Z",
       "avg30": 2.83,
       "avg7": 2.82,
       "avg1": 2.77,
@@ -424,7 +424,7 @@
     "SV7a-073": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.816Z",
+      "updated": "2026-12-14T12:23:52.553Z",
       "avg30": 2.64,
       "avg7": 2.16,
       "avg1": 2.32,
@@ -435,7 +435,7 @@
     "SV9-102": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 7.21,
       "avg7": 8.9,
       "avg1": 6.95,
@@ -446,7 +446,7 @@
     "SV9-109": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 14.19,
       "avg7": 20.44,
       "avg1": 31.31,
@@ -490,7 +490,7 @@
     "S12a-211": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 53.35,
       "avg7": 51.47,
       "avg1": 80,
@@ -501,7 +501,7 @@
     "SV7a-070": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.553Z",
       "avg30": 11.07,
       "avg7": 9.6,
       "avg1": 9.05,
@@ -1188,7 +1188,7 @@
     "SV2a-181": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.799Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 13.39,
       "avg7": 16.29,
       "avg1": 11.94,
@@ -1231,7 +1231,7 @@
     "S10a-074": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.857Z",
+      "updated": "2026-12-14T12:23:52.553Z",
       "avg30": 28.72,
       "avg7": 29.42,
       "avg1": 42.42,
@@ -1275,7 +1275,7 @@
     "S9-103": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.819Z",
+      "updated": "2026-12-14T12:23:52.568Z",
       "avg30": 190.65,
       "avg7": 174.85,
       "avg1": 339.95,
@@ -1286,7 +1286,7 @@
     "SV7a-067": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.585Z",
       "avg30": 2.47,
       "avg7": 2.42,
       "avg1": 1.89,
@@ -1396,7 +1396,7 @@
     "S10a-077": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.829Z",
+      "updated": "2026-12-14T12:23:52.570Z",
       "avg30": 10.4,
       "avg7": 10.31,
       "avg1": 9.76,
@@ -1407,7 +1407,7 @@
     "SV2a-176": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.796Z",
+      "updated": "2026-12-14T12:23:52.562Z",
       "avg30": 10.92,
       "avg7": 9.82,
       "avg1": 9.74,
@@ -1418,7 +1418,7 @@
     "SV2a-177": {
       "source": "cardmarket/tcgdex",
       "currency": "EUR",
-      "updated": "2026-12-13T12:23:52.824Z",
+      "updated": "2026-12-14T12:23:52.592Z",
       "avg30": 6.01,
       "avg7": 6.57,
       "avg1": 4.56,

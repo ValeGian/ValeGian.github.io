@@ -956,6 +956,15 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-23 — rev 74 (open source is a selection) ✅
+
+- **"Open source" is now "Selected open-source work"**, which says these are highlights,
+  as "Selected work" does, and ends with a "More on GitHub" link to the profile.
+  `RuledIndex` takes an optional `more` link for that. No list or count of the rest: a
+  GitHub search for my pull requests currently misses two of them (Transformers #50819
+  and vLLM #67978), and the recap of rev 68 repeated the highlights. The profile README
+  takes the same heading, without the link: it is the GitHub page itself.
+
 ### 2026-12-23 — rev 73 (DFlash2 among the draft models) ✅
 
 - The speculative-decoding row lists DFlash2 with Medusa, EAGLE-3 and DSpark. It is

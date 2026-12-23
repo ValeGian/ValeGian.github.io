@@ -7,8 +7,12 @@ import profile from '@data/profile.json';
 import type { ComponentProps } from 'astro/types';
 
 const { identity, links, education } = profile;
-const sections: { id: string; heading: string; items: ComponentProps<typeof IndexRow>[] }[] =
-  profile.sections;
+const sections: {
+  id: string;
+  heading: string;
+  more?: { label: string; href: string };
+  items: ComponentProps<typeof IndexRow>[];
+}[] = profile.sections;
 const paragraphs = identity.bio.split('\n\n');
 
 // Tells search engines whose page this is (schema.org Person).
@@ -45,7 +49,7 @@ const person = {
     </section>
 
     {sections.map((section) => (
-      <RuledIndex heading={section.heading} id={section.id}>
+      <RuledIndex heading={section.heading} id={section.id} more={section.more}>
         {section.items.map((item) => (
           <IndexRow
             title={item.title}

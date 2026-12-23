@@ -3,9 +3,11 @@ interface Props {
   heading: string;
   blurb?: string;
   id?: string;
+  /** Where the rest is, after a section of highlights. */
+  more?: { label: string; href: string };
 }
 
-const { heading, blurb, id } = Astro.props;
+const { heading, blurb, id, more } = Astro.props;
 ---
 
 <section class="index" id={id}>
@@ -14,6 +16,7 @@ const { heading, blurb, id } = Astro.props;
   <ul>
     <slot />
   </ul>
+  {more && <p class="more ui"><a href={more.href}>{more.label}</a></p>}
 </section>
 
 <style>
@@ -29,6 +32,11 @@ const { heading, blurb, id } = Astro.props;
   .blurb {
     color: var(--muted);
     margin-bottom: var(--space-4);
+  }
+
+  .more {
+    margin: var(--space-4) 0 0;
+    font-size: var(--size-sm);
   }
 
   ul {

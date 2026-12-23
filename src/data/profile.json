@@ -87,7 +87,11 @@
     },
     {
       "id": "open-source",
-      "heading": "Open source",
+      "heading": "Selected open-source work",
+      "more": {
+        "label": "More on GitHub",
+        "href": "https://github.com/ValeGian"
+      },
       "items": [
         {
           "title": "Lara Mini, featured in the Transformers v5.24.0 release",

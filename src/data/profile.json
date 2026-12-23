@@ -62,23 +62,25 @@
       "heading": "Selected work",
       "items": [
         {
-          "title": "Production LLM serving",
+          "metric": "3×",
+          "title": "lower peak-load p99 latency in production",
           "description": "Custom FP8 GEMM, attention and fused kernels that met a p99 latency target off-the-shelf engines couldn't: about 3× lower peak-load p99 on Hopper, 2× on Blackwell, and the same traffic on fewer GPUs.",
           "aside": "2026"
         },
         {
-          "title": "Speculative decoding",
+          "metric": "2×",
+          "title": "faster decoding in production, with draft models",
           "description": "Trained Medusa, EAGLE-3 and DSpark draft models and brought them to production, where DSpark now doubles decoding speed.",
           "aside": "2024–2026"
         },
         {
-          "title": "Low-precision inference",
-          "description": "FP8 in production, and quantization-aware distillation that takes models to NVFP4 (4-bit) with limited quality loss."
+          "title": "4-bit models with limited quality loss",
+          "description": "FP8 in production, and quantization-aware distillation that takes models to NVFP4."
         },
         {
-          "title": "Lara Mini",
+          "title": "Lara Mini, state of the art in its size class",
           "href": "https://huggingface.co/translated/Lara-4-Mini-Base",
-          "description": "Core team member for Translated's open MoE base model, state of the art in its size class; co-author of the <a href=\"https://arxiv.org/abs/2611.16956\">technical report</a>. I also added it to Hugging Face Transformers.",
+          "description": "Core team member for Translated's open MoE base model; co-author of the <a href=\"https://arxiv.org/abs/2611.16956\">technical report</a>. I also added it to Hugging Face Transformers.",
           "aside": "2026"
         }
       ]
@@ -88,21 +90,35 @@
       "heading": "Open source",
       "items": [
         {
-          "title": "Lara Mini model support",
+          "title": "Lara Mini, featured in the Transformers v5.24.0 release",
           "href": "https://github.com/huggingface/transformers/pull/50819",
-          "description": "Added Lara Mini, a hybrid Gated DeltaNet and MoE model, to Hugging Face Transformers: merged and featured in the v5.24.0 release notes. Support for <a href=\"https://github.com/vllm-project/vllm/pull/67978\">vLLM</a>, <a href=\"https://github.com/sgl-project/sglang/pull/57027\">SGLang</a> and <a href=\"https://github.com/NVIDIA/TensorRT-LLM/pull/23740\">TensorRT-LLM</a> is in review.",
+          "description": "Added Translated's hybrid Gated DeltaNet and MoE model to Hugging Face Transformers. Support for <a href=\"https://github.com/vllm-project/vllm/pull/67978\">vLLM</a>, <a href=\"https://github.com/sgl-project/sglang/pull/57027\">SGLang</a> and <a href=\"https://github.com/NVIDIA/TensorRT-LLM/pull/23740\">TensorRT-LLM</a> is in review.",
+          "meta": [
+            "Hugging Face Transformers",
+            "Merged"
+          ],
           "aside": "2026"
         },
         {
-          "title": "vLLM Speculators",
-          "href": "https://github.com/vllm-project/speculators/pull/1556",
-          "description": "Muon under FSDP2 runs Newton-Schulz on whole weight matrices instead of their shards: up to 1.9× faster training steps, with the update torch computes on unsharded matrices. Merged.",
-          "aside": "2026"
-        },
-        {
-          "title": "vLLM: NaN-free hybrid models",
+          "metric": "2.2×",
+          "title": "faster Qwen4 speculative decoding, from a NaN fix",
           "href": "https://github.com/vllm-project/vllm/pull/75056",
-          "description": "Linear-attention prefill left NaN in a KV-cache page that sliding-window layers read. The fix restores Qwen4 + DFlash2 speculative decoding, with over 4× the draft acceptance and up to 2.2× faster decoding on affected prompts, and stops Lara Mini from producing NaN on Ampere GPUs. Merged.",
+          "description": "Linear-attention prefill left NaN in a KV-cache page that sliding-window layers read. Fixed: over 4× the draft acceptance and up to 2.2× faster decoding on affected prompts, and no more NaN from Lara Mini on Ampere GPUs.",
+          "meta": [
+            "vLLM",
+            "Merged"
+          ],
+          "aside": "2026"
+        },
+        {
+          "metric": "1.9×",
+          "title": "faster draft-model training steps",
+          "href": "https://github.com/vllm-project/speculators/pull/1556",
+          "description": "Muon under FSDP2 now runs Newton-Schulz on whole weight matrices instead of their shards: up to 1.9× faster steps, with the update torch computes on unsharded matrices.",
+          "meta": [
+            "vLLM Speculators",
+            "Merged"
+          ],
           "aside": "2026"
         }
       ]

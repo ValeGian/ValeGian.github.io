@@ -3,15 +3,16 @@ interface Props {
   heading: string;
   blurb?: string;
   id?: string;
+  hasMetrics?: boolean;
 }
 
-const { heading, blurb, id } = Astro.props;
+const { heading, blurb, id, hasMetrics = false } = Astro.props;
 ---
 
 <section class="index" id={id}>
   <h2>{heading}</h2>
   {blurb && <p class="blurb">{blurb}</p>}
-  <ul>
+  <ul data-metrics={hasMetrics || undefined}>
     <slot />
   </ul>
 </section>

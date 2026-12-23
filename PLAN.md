@@ -956,6 +956,20 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-23 — rev 71 (a row can lead with its figure) ✅
+
+- **A row's headline is the result, not the project.** `IndexRow` takes an optional
+  `metric` ("3×", "2.2×"), set large in the accent and read on into the title ("3×" "lower
+  peak-load p99 latency in production"). A section with any figure gives them a column of
+  their own from 40rem, so they line up; at 360px the figure sits above its title. New
+  token `--size-metric`.
+- **Titles say what was achieved**; the project and its status move to the row's meta
+  line ("vLLM · Merged"). Selected work leads with 3× (p99) and 2× (decoding); Open
+  source with Lara Mini in Transformers v5.24.0, 2.2× (vLLM) and 1.9× (Speculators).
+- `index.astro` types the sections from `IndexRow`'s props, so a row field is declared
+  once. Verified at 360px and 1280px, light and dark: no horizontal overflow; zero client
+  JavaScript still.
+
 ### 2026-12-23 — rev 70 (open source: vLLM NaN fix) ✅
 
 - **New highlight: vLLM #75056 (merged).** GDN prefill left NaN in the KV-cache null

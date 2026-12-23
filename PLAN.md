@@ -956,6 +956,11 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-23 — rev 75 (Lara Mini is in vLLM) ✅
+
+- vLLM merged Lara Mini (#67978): the open-source row and the Selected work row say it
+  is in Transformers and vLLM; SGLang and TensorRT-LLM stay in review.
+
 ### 2026-12-23 — rev 74 (open source is a selection) ✅
 
 - **"Open source" is now "Selected open-source work"**, which says these are highlights,

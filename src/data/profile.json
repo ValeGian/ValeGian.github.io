@@ -80,7 +80,7 @@
         {
           "title": "Lara Mini, state of the art in its size class",
           "href": "https://huggingface.co/translated/Lara-4-Mini-Base",
-          "description": "Core team member for Translated's open MoE base model; co-author of the <a href=\"https://arxiv.org/abs/2611.16956\">technical report</a>. I also added it to Hugging Face Transformers.",
+          "description": "Core team member for Translated's open MoE base model; co-author of the <a href=\"https://arxiv.org/abs/2611.16956\">technical report</a>. I also added it to Hugging Face Transformers and vLLM.",
           "aside": "2026"
         }
       ]
@@ -96,7 +96,7 @@
         {
           "title": "Lara Mini, featured in the Transformers v5.24.0 release",
           "href": "https://github.com/huggingface/transformers/pull/50819",
-          "description": "Added Translated's hybrid Gated DeltaNet and MoE model to Hugging Face Transformers. Support for <a href=\"https://github.com/vllm-project/vllm/pull/67978\">vLLM</a>, <a href=\"https://github.com/sgl-project/sglang/pull/57027\">SGLang</a> and <a href=\"https://github.com/NVIDIA/TensorRT-LLM/pull/23740\">TensorRT-LLM</a> is in review.",
+          "description": "Added Translated's hybrid Gated DeltaNet and MoE model to Hugging Face Transformers, and then to <a href=\"https://github.com/vllm-project/vllm/pull/67978\">vLLM</a>. Support for <a href=\"https://github.com/sgl-project/sglang/pull/57027\">SGLang</a> and <a href=\"https://github.com/NVIDIA/TensorRT-LLM/pull/23740\">TensorRT-LLM</a> is in review.",
           "meta": [
             "Hugging Face Transformers",
             "Merged"

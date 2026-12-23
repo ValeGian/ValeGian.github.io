@@ -956,6 +956,13 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-23 — rev 73 (DFlash2 among the draft models) ✅
+
+- The speculative-decoding row lists DFlash2 with Medusa, EAGLE-3 and DSpark. It is
+  trained but not in production, so the row says that the first three went to production.
+- Quantization says how the models get there: the bio and the 4-bit row name
+  quantization-aware training and distillation (QAT, QAD), to NVFP4 and INT4.
+
 ### 2026-12-23 — rev 72 (the figure opens the title) ✅
 
 - **The figure is the first word of the title**, on the same line, bold in the accent,

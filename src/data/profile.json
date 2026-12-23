@@ -6,7 +6,7 @@
     "location": "Rome, Italy",
     "portrait": "/portrait.jpg",
     "description": "Valerio Giannini, AI Tech Lead and LLM inference engineer at Translated: production LLM serving, speculative decoding and low-precision inference.",
-    "bio": "I make large language models fast and reliable in production. At Translated I'm the AI tech lead for LLM inference: I own LLM inference for Lara, our translation service, where custom FP8 kernels and speculative decoding cut peak-load p99 latency about 3× and doubled decoding speed. I lead the team around it.\n\nDay to day that means vLLM internals, speculative decoding, low-precision inference and GPU kernel work on NVIDIA Hopper and Blackwell (H100/H200 and B200-class) GPUs, and measuring all of it carefully enough to trust the numbers.\n\nI joined Translated in 2022 to work on context-aware machine translation, the subject of my MSc thesis at the University of Pisa, and was the main maintainer of ModernMT, its neural MT engine, until 2025, while moving down the stack to the GPUs. Before that I was a software engineering intern at Amazon in Luxembourg."
+    "bio": "I make large language models fast and reliable in production. At Translated I'm the AI tech lead for LLM inference: I own LLM inference for Lara, our translation service, where custom FP8 kernels and speculative decoding cut peak-load p99 latency about 3× and doubled decoding speed. I lead the team around it.\n\nDay to day that means vLLM internals, speculative decoding, low-precision inference with quantization-aware training and distillation (QAT, QAD), and GPU kernel work on NVIDIA Hopper and Blackwell (H100/H200 and B200-class) GPUs, and measuring all of it carefully enough to trust the numbers.\n\nI joined Translated in 2022 to work on context-aware machine translation, the subject of my MSc thesis at the University of Pisa, and was the main maintainer of ModernMT, its neural MT engine, until 2025, while moving down the stack to the GPUs. Before that I was a software engineering intern at Amazon in Luxembourg."
   },
   "links": {
     "email": "46gianninivalerio@gmail.com",
@@ -70,12 +70,12 @@
         {
           "metric": "2×",
           "title": "faster decoding in production, with draft models",
-          "description": "Trained Medusa, EAGLE-3 and DSpark draft models and brought them to production, where DSpark now doubles decoding speed.",
+          "description": "Trained Medusa, EAGLE-3, DSpark and DFlash2 draft models, and brought the first three to production, where DSpark now doubles decoding speed.",
           "aside": "2024–2026"
         },
         {
           "title": "4-bit models with limited quality loss",
-          "description": "FP8 in production, and quantization-aware distillation that takes models to NVFP4."
+          "description": "FP8 in production, and quantization-aware training and distillation (QAT, QAD) that take models to NVFP4 and INT4."
         },
         {
           "title": "Lara Mini, state of the art in its size class",

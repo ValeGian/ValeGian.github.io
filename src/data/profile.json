@@ -98,6 +98,12 @@
           "href": "https://github.com/vllm-project/speculators/pull/1556",
           "description": "Muon under FSDP2 runs Newton-Schulz on whole weight matrices instead of their shards: up to 1.9× faster training steps, with the update torch computes on unsharded matrices. Merged.",
           "aside": "2026"
+        },
+        {
+          "title": "vLLM: NaN-free hybrid models",
+          "href": "https://github.com/vllm-project/vllm/pull/75056",
+          "description": "Linear-attention prefill left NaN in a KV-cache page that sliding-window layers read. The fix restores Qwen4 + DFlash2 speculative decoding, with over 4× the draft acceptance and up to 2.2× faster decoding on affected prompts, and stops Lara Mini from producing NaN on Ampere GPUs. Merged.",
+          "aside": "2026"
         }
       ]
     },

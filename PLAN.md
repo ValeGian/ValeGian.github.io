@@ -956,6 +956,14 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-23 — rev 70 (open source: vLLM NaN fix) ✅
+
+- **New highlight: vLLM #75056 (merged).** GDN prefill left NaN in the KV-cache null
+  block that sliding-window attention reads. Gains on the row: over 4× the draft
+  acceptance for Qwen4 + DFlash2 (22% → 97% in our runs, 13% → 62% in vllm#76585), up to
+  2.2× faster decoding (89 → 200 tok/s, measured in #76585), and Lara Mini without NaN on
+  Ampere GPUs. Same bullet in the profile README.
+
 ### 2026-12-15 — rev 69 (open source: highlights only) ✅
 
 - **The recap row is gone, and so is everything that kept it current**: the stats

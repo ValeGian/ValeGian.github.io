@@ -2,8 +2,8 @@
 /**
  * One row of a ruled index, the site's single repeating structure, used by every
  * section of the home page. Rules delimit rows; they are not decoration, so nothing
- * else on the site draws one. A row's metric is its headline figure: the title reads
- * on from it ("3×" "lower p99 latency").
+ * else on the site draws one. A row's metric opens its title, so the headline reads
+ * as one phrase: "3× lower p99 latency".
  */
 interface Props {
   title: string;
@@ -18,8 +18,8 @@ const { title, href, description, metric, meta = [], aside } = Astro.props;
 ---
 
 <li class="row">
-  {metric && <span class="row-metric numeric">{metric}</span>}
   <h3 class="row-title">
+    {metric && <span class="row-metric numeric">{metric}</span>}
     {href ? <a href={href}>{title}</a> : title}
   </h3>
   {aside && <span class="row-aside numeric">{aside}</span>}
@@ -34,45 +34,41 @@ const { title, href, description, metric, meta = [], aside } = Astro.props;
 <style>
   .row {
     display: grid;
-    grid-template-columns: [main] 1fr [aside] auto;
+    grid-template-columns: 1fr auto;
     gap: var(--space-1) var(--space-6);
     padding-block: var(--space-6);
     border-top: 1px solid var(--rule);
   }
 
-  .row-metric {
-    grid-column: 1 / -1;
-    font-size: var(--size-metric);
-    font-weight: 600;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    color: var(--accent);
-  }
-
   .row-title {
     font-size: var(--size-lg);
-    grid-column: main;
+    grid-column: 1;
+  }
+
+  .row-metric {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--accent);
+    margin-right: 0.1em;
   }
 
   .row-aside {
-    grid-column: aside;
+    grid-column: 2;
+    grid-row: 1;
     align-self: baseline;
     font-size: var(--size-sm);
     color: var(--muted);
   }
 
-  .row-description,
-  .row-meta {
-    grid-column: main / -1;
-  }
-
   .row-description {
+    grid-column: 1 / -1;
     margin: 0;
     max-width: 72ch;
     color: var(--muted);
   }
 
   .row-meta {
+    grid-column: 1 / -1;
     margin: var(--space-2) 0 0;
     max-width: none;
     font-size: var(--size-xs);
@@ -80,18 +76,5 @@ const { title, href, description, metric, meta = [], aside } = Astro.props;
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-1) var(--space-4);
-  }
-
-  /* Where a section has figures, they get a column of their own, so they line up
-     down the section and the eye can run along them. */
-  @media (min-width: 40rem) {
-    :global([data-metrics]) .row {
-      grid-template-columns: [metric] 6.5rem [main] 1fr [aside] auto;
-    }
-
-    :global([data-metrics]) .row-metric {
-      grid-column: metric;
-      grid-row: 1 / span 3;
-    }
   }
 </style>

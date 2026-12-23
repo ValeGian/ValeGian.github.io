@@ -45,11 +45,7 @@ const person = {
     </section>
 
     {sections.map((section) => (
-      <RuledIndex
-        heading={section.heading}
-        id={section.id}
-        hasMetrics={section.items.some((item) => item.metric !== undefined)}
-      >
+      <RuledIndex heading={section.heading} id={section.id}>
         {section.items.map((item) => (
           <IndexRow
             title={item.title}

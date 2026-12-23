@@ -956,6 +956,13 @@ static lookup, never fetched at runtime.
 
 ## 13. Progress log
 
+### 2026-12-23 — rev 72 (the figure opens the title) ✅
+
+- **The figure is the first word of the title**, on the same line, bold in the accent,
+  outside the link's underline: "**2.2×** faster Qwen4 speculative decoding". The column
+  of rev 71 kept it apart from the words it qualifies, which read badly; it is gone, with
+  its `data-metrics` flag and the `--size-metric` token. Rows are back to rev 70's grid.
+
 ### 2026-12-23 — rev 71 (a row can lead with its figure) ✅
 
 - **A row's headline is the result, not the project.** `IndexRow` takes an optional

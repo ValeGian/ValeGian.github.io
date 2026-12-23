@@ -32,7 +32,6 @@
   --size-xl: 1.5rem;
   --size-2xl: 2rem;
   --size-display: clamp(2.5rem, 1.4rem + 5vw, 5rem);
-  --size-metric: clamp(2rem, 1.6rem + 1vw, 2.5rem);
 
   --leading-tight: 1.15;
   --leading-snug: 1.35;
